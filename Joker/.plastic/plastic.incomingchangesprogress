@@ -1,0 +1,28 @@
+[
+  {
+    "MountId": "56e62dd7-241f-41e9-8c6b-dd4ca4513e62",
+    "AncestorCsetIds": [
+      8
+    ],
+    "SourceCsetId": 9,
+    "DestinationCsetId": 8,
+    "FileConflicts": [
+      {
+        "Path": "/Assets/Fonts/Noir_regular SDF.asset",
+        "ItemId": 1341,
+        "ParentItemId": 1332,
+        "BaseRevId": 1320,
+        "SourceRevId": 6810,
+        "DestinationRevId": 1362
+      },
+      {
+        "Path": "/Assets/Scenes/SampleScene.unity",
+        "ItemId": 913,
+        "ParentItemId": 688,
+        "BaseRevId": 1388,
+        "SourceRevId": 6812,
+        "DestinationRevId": 1388
+      }
+    ]
+  }
+]
